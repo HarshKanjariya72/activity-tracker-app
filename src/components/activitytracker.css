@@ -108,8 +108,12 @@ body {
 
 .toggle-btn {
   padding: 6px 10px;
+  cursor: pointer;
+  color: white;
   font-size: 14px;
   cursor: pointer;
+  border-radius: 1px;
+  background-color: green;
 }
 
 .priority-high { color: red; }
@@ -120,4 +124,8 @@ body {
   padding: 6px 10px;
   font-size: 14px;
   cursor: pointer;
+  color: white;
+  background-color: red;
+   border-radius: 1px;
+  
 }
